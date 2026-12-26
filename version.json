@@ -1,7 +1,7 @@
 ﻿{
-  "versionName": "1.5.0",
-  "versionCode": 6,
-  "sha256": "123E88C7AB61ADB0E41524A2A3B9B1A0CD7967DBBF45FA7DB23C2D937CC687AD",
+  "versionName": "1.6.0",
+  "versionCode": 7,
+  "sha256": "C7633666DA7AE17384D4E0557F8775802066C2F4F8F88B12F9794A42E20A496D",
   "apkUrl": "https://raw.githubusercontent.com/BartekGrabas/Statki-Bliskosci-Releases/main/Statki_Bliskosci_i_Zmyslow.apk",
-  "notes": "Wersja 1.5.0: wbudowany skaner kodow QR aparatem w oknie BT/QR, obsluga uprawnien kamery WebView, zachowana kopia v1.4.0."
+  "notes": "Wersja 1.6.0: efekty dzwiekowe Web Audio API (wylaczalne w ustawieniach), prawdziwy standardowy generator kodu QR V1-L (21x21, Reed-Solomon, offline)."
 }
