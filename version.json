@@ -1,7 +1,7 @@
 ﻿{
-  "versionName": "1.4.0",
-  "versionCode": 5,
-  "sha256": "1B0112F673896234A34F410990BEA80F0C9350108D0192459D37E25A10C0BB11",
+  "versionName": "1.5.0",
+  "versionCode": 6,
+  "sha256": "123E88C7AB61ADB0E41524A2A3B9B1A0CD7967DBBF45FA7DB23C2D937CC687AD",
   "apkUrl": "https://raw.githubusercontent.com/BartekGrabas/Statki-Bliskosci-Releases/main/Statki_Bliskosci_i_Zmyslow.apk",
-  "notes": "Wersja 1.4.0: przycisk Sprawdz aktualizacje w Ustawieniach, 293 pytania z Content Packa v5.0, Ster Okretowy, synchronizacja Bluetooth Classic (2 telefony), tryb Foto/Wideo lokalnie."
+  "notes": "Wersja 1.5.0: wbudowany skaner kodow QR aparatem w oknie BT/QR, obsluga uprawnien kamery WebView, zachowana kopia v1.4.0."
 }
