@@ -1,7 +1,7 @@
-﻿{
-  "versionName": "1.6.0",
-  "versionCode": 7,
-  "sha256": "C7633666DA7AE17384D4E0557F8775802066C2F4F8F88B12F9794A42E20A496D",
+{
+  "versionName": "1.7.0",
+  "versionCode": 8,
+  "sha256": "1FE06F74EAE8B0D83270496A53012CA4FBA19C9BA3C0471CE928EFB42D9C0B37",
   "apkUrl": "https://raw.githubusercontent.com/BartekGrabas/Statki-Bliskosci-Releases/main/Statki_Bliskosci_i_Zmyslow.apk",
-  "notes": "Wersja 1.6.0: efekty dzwiekowe Web Audio API (wylaczalne w ustawieniach), prawdziwy standardowy generator kodu QR V1-L (21x21, Reed-Solomon, offline)."
+  "notes": "Wersja 1.7.0: stabilny Bluetooth HOST/Szukaj + live sync i wysylanie profili, glos PL offline (TTS), 5-kolorowa plansza tematyczna, 5. zakladka Quiz TAK/NIE o sobie, 63 zadania (12 gadzetow, ubior obu osob, Mapa AxB, oral 85%+), 2-etapowe zatopienie z melodyjka striptizu i nagrodami nago, lekkie miny (3 przysiady)."
 }
