@@ -1,7 +1,7 @@
 {
-  "versionName": "1.9.0",
-  "versionCode": 10,
-  "sha256": "CAE5D490693B66A685441A72B1D6F0E64CAB608F03B117E60987CA6C64CAF291",
+  "versionName": "1.9.1",
+  "versionCode": 11,
+  "sha256": "06CB107E217BA78AD8DDBC959741A880C1A7087DA2E17FDEBAFA55019A4749A0",
   "apkUrl": "https://raw.githubusercontent.com/BartekGrabas/Statki-Bliskosci-Releases/main/Statki_Bliskosci_i_Zmyslow.apk",
-  "notes": "Wersja 1.9.0: glos TTS podaje konkretne ubranie do zdjecia, ikonki plomyka i statku w ogniu na siatce, ubior bez usuwania + potwierdzenie w Lobby, 30 pytan Jezykow Milosci (+5 nowych przed kazda gra), zobowiazania po grze dopasowane do jezyka zwyciezcy."
+  "notes": "Wersja 1.9.1: Quiz TAK/NIE pokazuje tylko potrzebna pule pytan (7 na 7x7, 10 na 10x10, 12 na 12x12) z bazy 50 pytan, przycisk pokaz/ukryj zaliczone, blokada startu w Lobby do uzupelnienia quizu oraz zapis weryfikacji partnera na zywo przy braku pytan."
 }
